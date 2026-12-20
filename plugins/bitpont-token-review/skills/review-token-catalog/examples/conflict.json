@@ -1,0 +1,11 @@
+{
+  "resource": "bridge.tokens",
+  "partial": false,
+  "data": {
+    "isPartial": false,
+    "tokens": [
+      {"chainId": "evm:31337", "symbol": "USDX", "isNative": false, "address": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "decimals": 6},
+      {"chainId": "evm:31337", "symbol": "USDX", "isNative": false, "address": "0xAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "decimals": 18}
+    ]
+  }
+}

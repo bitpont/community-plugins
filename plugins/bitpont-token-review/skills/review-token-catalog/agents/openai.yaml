@@ -1,0 +1,6 @@
+interface:
+  display_name: "Review Token Catalog"
+  short_description: "Inspect EVM identifiers and decimal conflicts"
+  default_prompt: "Use $bitpont-token-review:review-token-catalog on the offline collision example. Which cache keys would lose data?"
+policy:
+  allow_implicit_invocation: false

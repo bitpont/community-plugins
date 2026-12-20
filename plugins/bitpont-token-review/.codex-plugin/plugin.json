@@ -1,0 +1,28 @@
+{
+  "name": "bitpont-token-review",
+  "version": "0.1.0",
+  "description": "Review EVM token catalog rows before using them in a cache, importer or dashboard.",
+  "author": {
+    "name": "Bitpont",
+    "url": "https://github.com/bitpont"
+  },
+  "homepage": "https://www.bitpont.com/developers/api-reference/",
+  "repository": "https://github.com/openai/community-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["token-metadata", "api-review", "evm", "data-quality"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bitpont Token Review",
+    "shortDescription": "Catch token catalog collisions before import.",
+    "longDescription": "Review public token identifiers, native balance flags and decimal precision. Try a bundled offline example or approve a single fixed Bitpont API lookup. This skill requires no API key or wallet.",
+    "developerName": "Bitpont",
+    "category": "Developer Tools",
+    "websiteURL": "https://www.bitpont.com/developers/api-reference/",
+    "privacyPolicyURL": "https://www.bitpont.com/privacy/",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "Use $bitpont-token-review:review-token-catalog on the offline collision example. Which cache keys would lose data?",
+      "Use $bitpont-token-review:review-token-catalog on the offline conflict example. Explain why the import should stop."
+    ]
+  }
+}
